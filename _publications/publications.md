@@ -9,7 +9,7 @@ author_profile: true
   
 Jump to: [1984-9](#M1984), [1990-4](#M1990), [1995-9](#M1995), [2000-4](#M2000), [2005-9](#M2005), [2010-14](#M2010), [2015-19](#M2015), [Grey literature](#Reports)
 
--   Moultrie, T. A. and Timæus, I. M.  [Institutions and Africa's future fertility decline](https://doi.org/10.1353/sor.2026.a1009027 "Publisher's website") *Social Research*, 2026, **93**(4), 1007-1041. ([Accepted version](https://researchonline.lshtm.ac.uk/4682896/ "LSHTM Research Online"))
+-   Moultrie, T. A. and Timæus, I. M.  [Institutions and Africa's future fertility decline](https://doi.org/10.1353/sor.2026.a1009027 "Publisher's website") *Social Research*, 2026, **93**(4), 1007-1041. ([Preprint](https://doi.org/10.31235/osf.io/wzupb_v1 "SocArXiv"))
 -   ![](../images/itim_rr.gif){:height="15" width="15"}Masquelier, B. and Timæus, I. M. [Estimating adult mortality based on maternal orphanhood in populations with HIV/AIDS](https://doi.org/10.1080/00324728.2024.2416185). *Population Studies*, 2025, **79**, 337-357. ([Open-access](https://doi.org/10.1080/00324728.2024.2416185))
 
 -   Masquelier, B., Menashe-Oren, A., Reniers, G. and Timæus, I. M. [A new method for estimating recent adult mortality from summary sibling histories](https://doi.org/10.1186/s12963-024-00350-0), *Population Health Metrics*, 2024, **22**, 32. ([Open-access](https://doi.org/10.1186/s12963-024-00350-0))
